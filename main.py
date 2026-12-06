@@ -55,7 +55,7 @@ def run_video(model, source):
             break
 
         results = model.track(frame, persist=True, classes=[0],
-                              conf=config.CONF, verbose=False)
+                              conf=config.CONF, verbose=False, tracker="bytetrack.yaml")
         boxes = results[0].boxes
         now = len(boxes)
 
