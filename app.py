@@ -206,7 +206,7 @@ elif start:
         if not ok:
             break
 
-        res = model.track(frame, persist=True, classes=[0], conf=conf, verbose=False)
+        res = model.track(frame, persist=True, classes=[0], conf=conf, verbose=False, tracker="bytetrack.yaml")
         boxes = res[0].boxes
         now = len(boxes)
         peak = max(peak, now)
