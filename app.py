@@ -155,7 +155,7 @@ if source_type == "Image":
             cv2.rectangle(annotated, (x1, y1), (x2, y2), (0, 200, 0), th)
             cv2.putText(annotated, f"Person {n}", (x1, max(y1 - 8, 15)),
                     cv2.FONT_HERSHEY_SIMPLEX, fs, (0, 200, 0), th)
-frame_ph.image(annotated, channels="BGR", ...)
+frame_ph.image(annotated, channels="BGR", width="stretch")
         frame_ph.image(res[0].plot(), channels="BGR", width="stretch")
         show_metrics(0, 0, total, 0.0, total)
         st.success(f"People detected: {total}")
